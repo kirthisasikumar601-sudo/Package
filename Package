@@ -1,0 +1,15 @@
+import mypack.MyInterface;   // Import user defined package
+
+class Demo implements MyInterface {
+
+    public void display() {
+        System.out.println("User Defined Package and Interface Example");
+    }
+}
+
+public class TestPackage {
+    public static void main(String[] args) {
+        Demo obj = new Demo();
+        obj.display();
+    }
+}
